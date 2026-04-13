@@ -1,0 +1,11 @@
+node_modules/
+.env
+upload/images/*
+upload/banners/*
+upload/gallery/*
+upload/blog/*
+upload/avatars/*
+upload/services/*
+!upload/**/.gitkeep
+npm-debug.log*
+.DS_Store

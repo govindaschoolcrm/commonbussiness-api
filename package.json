@@ -1,0 +1,27 @@
+{
+  "name": "commonbussiness-api",
+  "version": "1.0.0",
+  "description": "Node.js REST API for CommonBiz website — SaaS multi-tenant backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js",
+    "prod": "node index.js"
+  },
+  "keywords": ["commonbiz", "api", "saas", "nodejs", "mysql"],
+  "author": "Govinda Sajnani <govindasajnani1508@gmail.com>",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.3.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.9.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
